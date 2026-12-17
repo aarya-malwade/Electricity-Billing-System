@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "lib/mysql-connector-j-9.7.0.jar"
+    ],
+    "java.runtime.version": "26",
+    "liveServer.settings.port": 5501
+}

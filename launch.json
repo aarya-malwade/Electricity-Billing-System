@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run LoginPage (with MySQL JDBC)",
+            "type": "java",
+            "name": "Launch LoginPage",
+            "request": "launch",
+            "mainClass": "LoginPage",
+            "projectName": "Electricitybillingsystem1",
+            "cwd": "${workspaceFolder}",
+            "args": "",
+            "vmArgs": "-Dfile.encoding=UTF-8",
+            "console": "integratedTerminal",
+            "preLaunchTask": "java: compile with classpath"
+        }
+    ]
+}

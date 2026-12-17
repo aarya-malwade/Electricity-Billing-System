@@ -1,36 +1,47 @@
-# Electricity-Billing-System
-Electricity billing system that records meter readings, calculates bills using slab-based tariffs, and manages customer accounts and payments.
-
 # Electricity Billing System
 
-A software system that automates electricity billing. It stores customer
-details, records meter readings, calculates the bill from units consumed,
-and tracks payments, replacing manual billing with a faster and less
-error-prone process.
+## Quick Start
 
-## Features
-- Customer registration and account management
-- Meter reading entry
-- Automatic bill calculation (slab-based tariff, fixed charges, taxes)
-- Bill generation and bill history
-- Payment recording and pending-dues tracking
-- Admin login to manage customers and billing
+### ✅ Easiest Way to Run (Recommended)
 
-## Tech Stack
-<Language> | <Database> | <GUI/Framework>
+Double-click `run.bat` from this folder:
+```
+C:\Users\HP\Desktop\Electricitybillingsystem1\run.bat
+```
 
-## Getting Started
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
-<install dependencies>
-<run command>
+This will:
+1. Check for the MySQL Connector JAR
+2. Compile all Java files
+3. Start the application with the correct classpath
 
-## Billing Logic
-Bill = (units consumed × slab rate) + fixed charges + taxes
-<Add your slab rates here>
+### 🔧 Manual Run (if needed)
 
-## Project Info
-<Course / College / Guide / Team members>
+From command prompt in this folder:
+```batch
+javac -cp lib\mysql-connector-j-9.7.0.jar src\*.java
+java -cp lib\mysql-connector-j-9.7.0.jar;src LoginPage
+```
 
-## License
-<add a license, e.g. MIT>
+## ⚠️ Important Notes
+
+- **MySQL Database Required**: Make sure MySQL is running and the database `electricity_db` exists
+- **Database Credentials**: Username: `root`, Password: `13072004` (configured in `DBConnection.java`)
+- **JDBC Driver**: The MySQL Connector JAR (`lib/mysql-connector-j-9.7.0.jar`) must be present
+
+## 🔑 Login Credentials
+
+Username: `admin`  
+Password: `admin`
+
+## ✨ Features
+
+1. **Login Page** - Secure admin login
+2. **New Customer** - Add new customers to the system
+3. **Generate Bill** - Create electricity bills for customers
+4. **Invoice** - View and print bill invoices
+
+## ❌ If You Get "JDBC Driver Not Found" Error
+
+This means the MySQL Connector JAR is not on the classpath. **Always use `run.bat`** to start the application—it automatically includes the driver.
+
+**Do NOT** use VS Code's direct Run button or Java Code Runner extension, as they don't include the MySQL JAR on the classpath.
